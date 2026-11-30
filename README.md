@@ -4,9 +4,11 @@
  change reg D and S and  mgg regs to make math
  USE NUMBERS
 
-
+alp3.5v
+its just like more bugs
+from alp4.v(but there is a just written - it works)
  alp4.v 
  is my best version
  which l made by assign
- there l add 1version of comand block
+ there l add 2version of comand block
  and some change architecture 
